@@ -1,0 +1,29 @@
+# Данные — учебные датасеты Практикума, не публикуем
+data/
+*.csv
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+old_versions/ 
+
+
+
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+.env
+venv/
